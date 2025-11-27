@@ -1,0 +1,1730 @@
+[gd_scene load_steps=17 format=3 uid="uid://bxpcaqei5une1"]
+
+[ext_resource type="Script" uid="uid://dh2n2f476hld6" path="res://Scripts/game_levels_or_maps.gd" id="1_jukyq"]
+[ext_resource type="Texture2D" uid="uid://dshsqgbpvcgqq" path="res://Assets/Random/download11.jpg" id="2_efogi"]
+[ext_resource type="FontFile" uid="uid://cuu45o33l18fl" path="res://fonts/ScienceGothic-VariableFont_CTRS,slnt,wdth,wght.ttf" id="3_efogi"]
+[ext_resource type="Texture2D" uid="uid://coirtyro881gj" path="res://Assets/Random/signs_196.png" id="3_yxiva"]
+[ext_resource type="Texture2D" uid="uid://b5dd1x7jiir88" path="res://Assets/Mediavel/MediavelFree.png" id="5_yxiva"]
+[ext_resource type="Texture2D" uid="uid://cu8kaucdqfqsy" path="res://Assets/Pixel Art Padlock Pack - Animated/Old Padlock/BLACK/Sprites/Old Padlock - BLACK - 0000.png" id="6_167bl"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3w33e"]
+texture = ExtResource("2_efogi")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qvdyp"]
+texture = ExtResource("3_yxiva")
+region_rect = Rect2(992, 802, 207, 173)
+modulate_color = Color(0.8217887, 0.82178867, 0.82178867, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_iwr04"]
+texture = ExtResource("3_yxiva")
+region_rect = Rect2(992, 802, 207, 173)
+modulate_color = Color(0.39215687, 0.39215687, 0.39215687, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ulsi5"]
+texture = ExtResource("3_yxiva")
+region_rect = Rect2(992, 802, 207, 173)
+modulate_color = Color(0.5882353, 0.5882353, 0.5882353, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7w07h"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_167bl"]
+texture = ExtResource("5_yxiva")
+region_rect = Rect2(224, 34, 32, 30)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jmi2a"]
+texture = ExtResource("5_yxiva")
+region_rect = Rect2(224, 34, 32, 30)
+modulate_color = Color(0.39215687, 0.39215687, 0.39215687, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_08x54"]
+texture = ExtResource("5_yxiva")
+region_rect = Rect2(224, 34, 32, 30)
+modulate_color = Color(0.7058824, 0.7058824, 0.7058824, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_u104k"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_u104k"]
+texture = ExtResource("5_yxiva")
+region_rect = Rect2(224, 34, 32, 30)
+modulate_color = Color(0.7058824, 0.7058824, 0.7058824, 1)
+
+[node name="Game Levels_Or_Maps" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_jukyq")
+metadata/_edit_vertical_guides_ = [24.0, 1128.0]
+metadata/_edit_horizontal_guides_ = [626.0, 76.0]
+
+[node name="BG" type="Panel" parent="."]
+z_index = -1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_3w33e")
+metadata/_edit_lock_ = true
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -287.5
+offset_top = 16.0
+offset_right = 287.5
+offset_bottom = 88.0
+grow_horizontal = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 5
+theme_override_constants/shadow_offset_y = 5
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 48
+text = "S E L E C T   L E V E L"
+metadata/_edit_lock_ = true
+
+[node name="Back" type="Button" parent="."]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 9.0
+offset_right = 152.0
+offset_bottom = 89.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxTexture_qvdyp")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_iwr04")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ulsi5")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_7w07h")
+text = "Back"
+metadata/_edit_lock_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -446.0
+offset_top = -189.0
+offset_right = 446.0
+offset_bottom = 251.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 30
+alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 28
+alignment = 1
+
+[node name="Level 1" type="Button" parent="VBoxContainer/HBoxContainer"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_167bl")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+text = "1"
+
+[node name="Level 2" type="Button" parent="VBoxContainer/HBoxContainer"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer/Level 2"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 3" type="Button" parent="VBoxContainer/HBoxContainer"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer/Level 3"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 4" type="Button" parent="VBoxContainer/HBoxContainer"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer/Level 4"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 5" type="Button" parent="VBoxContainer/HBoxContainer"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer/Level 5"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 6" type="Button" parent="VBoxContainer/HBoxContainer"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer/Level 6"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 7" type="Button" parent="VBoxContainer/HBoxContainer"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer/Level 7"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 8" type="Button" parent="VBoxContainer/HBoxContainer"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer/Level 8"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 9" type="Button" parent="VBoxContainer/HBoxContainer"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer/Level 9"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 10" type="Button" parent="VBoxContainer/HBoxContainer"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer/Level 10"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 28
+alignment = 1
+
+[node name="Level 1" type="Button" parent="VBoxContainer/HBoxContainer2"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer2/Level 1"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 2" type="Button" parent="VBoxContainer/HBoxContainer2"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer2/Level 2"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 3" type="Button" parent="VBoxContainer/HBoxContainer2"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer2/Level 3"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 4" type="Button" parent="VBoxContainer/HBoxContainer2"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer2/Level 4"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 5" type="Button" parent="VBoxContainer/HBoxContainer2"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer2/Level 5"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 6" type="Button" parent="VBoxContainer/HBoxContainer2"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer2/Level 6"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 7" type="Button" parent="VBoxContainer/HBoxContainer2"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer2/Level 7"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 8" type="Button" parent="VBoxContainer/HBoxContainer2"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer2/Level 8"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 9" type="Button" parent="VBoxContainer/HBoxContainer2"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer2/Level 9"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 10" type="Button" parent="VBoxContainer/HBoxContainer2"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer2/Level 10"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 28
+alignment = 1
+
+[node name="Level 1" type="Button" parent="VBoxContainer/HBoxContainer3"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer3/Level 1"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 2" type="Button" parent="VBoxContainer/HBoxContainer3"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer3/Level 2"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 3" type="Button" parent="VBoxContainer/HBoxContainer3"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer3/Level 3"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 4" type="Button" parent="VBoxContainer/HBoxContainer3"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer3/Level 4"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 5" type="Button" parent="VBoxContainer/HBoxContainer3"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer3/Level 5"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 6" type="Button" parent="VBoxContainer/HBoxContainer3"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer3/Level 6"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 7" type="Button" parent="VBoxContainer/HBoxContainer3"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer3/Level 7"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 8" type="Button" parent="VBoxContainer/HBoxContainer3"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer3/Level 8"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 9" type="Button" parent="VBoxContainer/HBoxContainer3"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer3/Level 9"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 10" type="Button" parent="VBoxContainer/HBoxContainer3"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer3/Level 10"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 28
+alignment = 1
+
+[node name="Level 1" type="Button" parent="VBoxContainer/HBoxContainer4"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer4/Level 1"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 2" type="Button" parent="VBoxContainer/HBoxContainer4"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer4/Level 2"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 3" type="Button" parent="VBoxContainer/HBoxContainer4"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer4/Level 3"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 4" type="Button" parent="VBoxContainer/HBoxContainer4"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer4/Level 4"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 5" type="Button" parent="VBoxContainer/HBoxContainer4"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer4/Level 5"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 6" type="Button" parent="VBoxContainer/HBoxContainer4"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer4/Level 6"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 7" type="Button" parent="VBoxContainer/HBoxContainer4"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer4/Level 7"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 8" type="Button" parent="VBoxContainer/HBoxContainer4"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer4/Level 8"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 9" type="Button" parent="VBoxContainer/HBoxContainer4"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer4/Level 9"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 10" type="Button" parent="VBoxContainer/HBoxContainer4"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer4/Level 10"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 28
+alignment = 1
+
+[node name="Level 1" type="Button" parent="VBoxContainer/HBoxContainer5"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer5/Level 1"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 2" type="Button" parent="VBoxContainer/HBoxContainer5"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer5/Level 2"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 3" type="Button" parent="VBoxContainer/HBoxContainer5"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer5/Level 3"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 4" type="Button" parent="VBoxContainer/HBoxContainer5"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer5/Level 4"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 5" type="Button" parent="VBoxContainer/HBoxContainer5"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer5/Level 5"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 6" type="Button" parent="VBoxContainer/HBoxContainer5"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer5/Level 6"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 7" type="Button" parent="VBoxContainer/HBoxContainer5"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer5/Level 7"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 8" type="Button" parent="VBoxContainer/HBoxContainer5"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer5/Level 8"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 9" type="Button" parent="VBoxContainer/HBoxContainer5"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer5/Level 9"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[node name="Level 10" type="Button" parent="VBoxContainer/HBoxContainer5"]
+z_index = 2
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("3_efogi")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_u104k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jmi2a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_08x54")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_u104k")
+icon_alignment = 1
+
+[node name="Lock" type="TextureRect" parent="VBoxContainer/HBoxContainer5/Level 10"]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -33.0
+offset_top = -35.0
+offset_right = 32.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("6_167bl")
+stretch_mode = 3
+
+[connection signal="pressed" from="Back" to="." method="_on_back_pressed"]

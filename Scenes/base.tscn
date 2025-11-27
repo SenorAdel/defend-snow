@@ -1,0 +1,60 @@
+[gd_scene load_steps=8 format=3 uid="uid://dnqtydrcw3gjw"]
+
+[ext_resource type="Texture2D" uid="uid://ce5jy0uk11ww8" path="res://Assets/Random/Only Cat.png" id="1_rpg24"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_3vi8l"]
+radius = 19.0
+height = 62.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8rhti"]
+atlas = ExtResource("1_rpg24")
+region = Rect2(0, 130, 64, 65)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ohhpf"]
+atlas = ExtResource("1_rpg24")
+region = Rect2(64, 130, 64, 65)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_21bcp"]
+atlas = ExtResource("1_rpg24")
+region = Rect2(128, 130, 64, 65)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tpea4"]
+atlas = ExtResource("1_rpg24")
+region = Rect2(192, 130, 64, 65)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_42dj3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8rhti")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ohhpf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_21bcp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tpea4")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 2.0
+}]
+
+[node name="Base" type="Node2D"]
+
+[node name="Area2D" type="Area2D" parent="."]
+priority = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+z_index = 1
+position = Vector2(0, 10)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_3vi8l")
+
+[node name="Cat" type="AnimatedSprite2D" parent="Area2D"]
+sprite_frames = SubResource("SpriteFrames_42dj3")
+animation = &"Idle"
+autoplay = "Idle"
+frame_progress = 0.07590651
